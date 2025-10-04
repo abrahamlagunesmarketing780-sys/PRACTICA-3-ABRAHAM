@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tipos de Formularios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Ejemplos de Formularios</h1>
+    <p>Diferentes tipos de formularios en HTML</p>
+  </header>
+
+  <!-- Formulario de inicio de sesión -->
+  <section>
+    <h2>Formulario de Inicio de Sesión</h2>
+    <form>
+      <input type="text" placeholder="Usuario" required>
+      <input type="password" placeholder="Contraseña" required>
+      <button type="submit">Ingresar</button>
+    </form>
+  </section>
+
+  <!-- Formulario de registro -->
+  <section>
+    <h2>Formulario de Registro</h2>
+    <form>
+      <input type="text" placeholder="Nombre completo" required>
+      <input type="email" placeholder="Correo electrónico" required>
+      <input type="password" placeholder="Contraseña" required>
+      <input type="date" required>
+      <button type="submit">Registrarse</button>
+    </form>
+  </section>
+
+  <!-- Formulario de contacto -->
+  <section>
+    <h2>Formulario de Contacto</h2>
+    <form>
+      <input type="text" placeholder="Nombre" required>
+      <input type="email" placeholder="Correo" required>
+      <textarea placeholder="Escribe tu mensaje..." rows="4"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Formulario de encuesta -->
+  <section>
+    <h2>Formulario de Encuesta</h2>
+    <form>
+      <label>¿Qué sistema operativo usas?</label>
+      <select>
+        <option>Windows</option>
+        <option>Linux</option>
+        <option>MacOS</option>
+        <option>Otro</option>
+      </select>
+      <label>¿Recomendarías nuestro servicio?</label>
+      <input type="radio" name="recomendacion"> Sí
+      <input type="radio" name="recomendacion"> No
+      <button type="submit">Enviar encuesta</button>
+    </form>
+  </section>
+
+  <!-- Formulario de búsqueda -->
+  <section>
+    <h2>Formulario de Búsqueda</h2>
+    <form>
+      <input type="search" placeholder="Buscar...">
+      <button type="submit">Buscar</button>
+    </form>
+  </section>
+
+</body>
+</html>
